@@ -1,0 +1,34 @@
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Editor / IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Backend build & IDE generated outputs
+backend/target/
+backend/target_classes/
+backend/target_test-classes/
+backend/.apt_generated/
+backend/.apt_generated_tests/
+backend/.settings/
+backend/.classpath
+backend/.project
+
+# Client build & dependencies
+client/node_modules/
+client/.next/
+client/out/
+client/build/
+client/*.tsbuildinfo
+client/next-env.d.ts
